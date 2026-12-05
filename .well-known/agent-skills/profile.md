@@ -1,11 +1,11 @@
 # Jack Howard – Profile Skill
 
-Retrieve public profile information for Jack Howard, a principal full-stack software engineer.
+Retrieve public profile information for Jack Howard, a software architect.
 
 ## Details
 
 - **Name**: Jack Howard
-- **Title**: Principal Software Engineer at Expel
+- **Title**: Software Architect at Expel
 - **Site**: https://jackhowa.com
 - **GitHub**: https://github.com/JackHowa
 - **Specialties**: React, Node.js, AWS
