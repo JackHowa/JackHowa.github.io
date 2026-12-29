@@ -62,11 +62,20 @@ h4 {
   font-size: 1rem;
 }
 
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
 .contact {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1.25rem;
   margin-top: 0.5rem;
+}
+
+.print-only {
+  display: none;
 }
 
 .company {
@@ -131,8 +140,12 @@ dt {
     padding: 0;
   }
 
-  .home {
+  nav {
     display: none;
+  }
+
+  .print-only {
+    display: inline;
   }
 
   h1 {
