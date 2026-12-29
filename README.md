@@ -28,6 +28,10 @@ Outputs to docs folder per silly github pages config that allows [docs](https://
 
 Watches and serves input. Note: Do not edit `_site` files directly.
 
+## Resume
+
+The resume at [/resume/](https://jackhowa.com/resume/) is built from `_data/resume.json`. Edit that file to update it. Printing the page gives a clean PDF.
+
 ## Tech
 
 - [11ty](https://www.11ty.dev/) static-site generator

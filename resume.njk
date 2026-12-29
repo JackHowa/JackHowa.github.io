@@ -1,0 +1,78 @@
+---
+permalink: /resume/index.html
+metaTitle: Jack Howard's resume
+metaDescription: "Resume of Jack Howard, a software architect who builds AI developer tools with Claude Code, MCP, and React."
+metaCanonicalURL: "https://jackhowa.com/resume/"
+---
+
+<!DOCTYPE html>
+<html lang="en-us">
+
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <meta name="description" content="{{metaDescription}}"/>
+    <meta name="theme-color" content="#113134" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#ffcfb8" media="(prefers-color-scheme: light)">
+    {% set css %}
+    {% include "resume.css" %}
+    {% endset %}
+    <style>
+      {{css | cssmin | safe}}
+    </style>
+    <meta property="og:title" content="{{metaTitle}}"/>
+    <meta property="og:description" content="{{metaDescription}}"/>
+    <meta property="og:url" content="{{metaCanonicalURL}}"/>
+    <meta property="og:type" content="profile"/>
+    <link rel="canonical" href="{{metaCanonicalURL}}"/>
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png"/>
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png"/>
+    <title>{{metaTitle}}</title>
+  </head>
+
+  <body>
+    <main>
+      <a class="home" href="/">Home</a>
+      <h1>{{resume.name}}</h1>
+      <p class="contact">
+        <span>{{resume.location}}</span>
+        {%- for link in resume.links %}
+        <a href="{{link.url}}">{{link.label}}</a>
+        {%- endfor %}
+      </p>
+
+      <h2>Experience</h2>
+      {%- for job in resume.experience %}
+      <section class="company">
+        <div class="row"><h3>{{job.company}}</h3><span>{{job.dates}}</span></div>
+        {%- for role in job.roles %}
+        <div class="role">
+          <div class="row"><h4>{{role.title}}</h4>{% if role.dates %}<span>{{role.dates}}</span>{% endif %}</div>
+          <ul>
+            {%- for highlight in role.highlights %}
+            <li>{{highlight}}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endfor %}
+      </section>
+      {%- endfor %}
+
+      <h2>Skills</h2>
+      <dl>
+        {%- for skill in resume.skills %}
+        <div><dt>{{skill.group}}:</dt> <dd>{{skill.items}}</dd></div>
+        {%- endfor %}
+      </dl>
+
+      <h2>Education &amp; Certifications</h2>
+      <ul class="education">
+        {%- for item in resume.education %}
+        <li>{{item}}</li>
+        {%- endfor %}
+      </ul>
+    </main>
+  </body>
+
+</html>

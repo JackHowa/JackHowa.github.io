@@ -1,0 +1,107 @@
+{
+  "name": "Jack Howard",
+  "location": "Scottsdale, AZ (Remote or Hybrid)",
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/jackhowa" },
+    { "label": "GitHub", "url": "https://github.com/JackHowa" },
+    { "label": "jackhowa.com", "url": "https://jackhowa.com/" }
+  ],
+  "experience": [
+    {
+      "company": "Expel",
+      "dates": "Oct 2022 – Present",
+      "roles": [
+        {
+          "title": "Software Architect",
+          "dates": "Oct 2026 – Present",
+          "highlights": [
+            "Building a Claude Code software factory with automated development lifecycle stages",
+            "Adding automated tests and evals that help AI reviews learn and improve over time",
+            "Collaborating with QA on AI-driven testing with Playwright MCP"
+          ]
+        },
+        {
+          "title": "Principal Software Engineer",
+          "dates": "Feb 2024 – Oct 2026",
+          "highlights": [
+            "Optimized Elasticsearch and migrated its data, cutting spend 66% and saving six figures",
+            "Mentored engineers on MCP, accessibility, performance, and front-end best practices",
+            "Scaled React migrations with Vertex AI codemods and Claude Code skills",
+            "Architected MCP servers with generative UI and clear descriptions of when to use skills"
+          ]
+        },
+        {
+          "title": "Senior Software Engineer",
+          "dates": "Oct 2022 – Feb 2024",
+          "highlights": [
+            "Created and maintained a themeable design system with React and TypeScript",
+            "Migrated app to Next.js with no regressions, raising Lighthouse performance (75 to 99)"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "The Washington Post (Arc XP)",
+      "dates": "Feb 2020 – Oct 2022",
+      "roles": [
+        {
+          "title": "Senior Full Stack Software Engineer",
+          "dates": "Jan 2022 – Oct 2022",
+          "highlights": ["Architected a design system with documentation and best-practice tutorials"]
+        },
+        {
+          "title": "Full Stack Software Engineer",
+          "dates": "Feb 2020 – Jan 2022",
+          "highlights": ["Crafted a theme-based design system in React and maintained scalable AWS services"]
+        }
+      ]
+    },
+    {
+      "company": "HAAS Alert",
+      "dates": "May 2019 – Jan 2020",
+      "roles": [
+        {
+          "title": "Senior Software Engineer",
+          "dates": "Oct 2019 – Jan 2020",
+          "highlights": ["Scaled React data handling in app 10x for larger clients"]
+        },
+        {
+          "title": "Software Engineer",
+          "dates": "May 2019 – Oct 2019",
+          "highlights": ["Built a React tracking map for emergency clients with real-time WebSockets and Redux"]
+        }
+      ]
+    },
+    {
+      "company": "Origin Investments",
+      "dates": "May 2018 – Apr 2019",
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "highlights": ["Solved front-end performance and accessibility issues in React apps"]
+        }
+      ]
+    },
+    {
+      "company": "Realnets",
+      "dates": "Sept 2017 – May 2018",
+      "roles": [
+        {
+          "title": "Full Stack Developer",
+          "highlights": ["Built apps for start-ups with React and PHP frameworks"]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    { "group": "Core", "items": "TypeScript, JavaScript, React, Next.js, Node.js, HTML, CSS, Sass" },
+    { "group": "Data and AI", "items": "PostgreSQL, MongoDB, Elasticsearch, Claude Code, MCP, Vertex AI" },
+    { "group": "Tools", "items": "GitHub Actions, AWS (EC2, S3, Lambda, CloudFormation, DynamoDB), Kubernetes" },
+    { "group": "Testing", "items": "Playwright, React Testing Library, Jest, Storybook, Cypress" }
+  ],
+  "education": [
+    "Claude Certified Architect — Anthropic, 2026",
+    "Dev Bootcamp — Software Engineering, 2017",
+    "University of Missouri-Columbia — Bachelor of Journalism, 2016"
+  ]
+}
