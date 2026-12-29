@@ -28,7 +28,7 @@
             "Optimized Elasticsearch and migrated its data, cutting spend 66% and saving six figures",
             "Mentored engineers on MCP, accessibility, performance, and front-end best practices",
             "Scaled React migrations with Vertex AI codemods and Claude Code skills",
-            "Architected MCP servers with generative UI and clear descriptions of when to use skills"
+            "Architected MCP servers with generative UI and PostgreSQL back-end optimizations"
           ]
         },
         {
@@ -36,7 +36,7 @@
           "dates": "Oct 2022 – Feb 2024",
           "highlights": [
             "Created and maintained a themeable design system with React and TypeScript",
-            "Migrated app to Next.js with no regressions, raising Lighthouse performance (75 to 99)"
+            "Migrated React app to Next.js with no regressions, raising Lighthouse score (75 to 99)"
           ]
         }
       ]
@@ -53,7 +53,7 @@
         {
           "title": "Full Stack Software Engineer",
           "dates": "Feb 2020 – Jan 2022",
-          "highlights": ["Crafted a theme-based design system in React and maintained scalable AWS services"]
+          "highlights": ["Built a theme-based React design system and ran AWS services with Docker and CI/CD"]
         }
       ]
     },
@@ -96,7 +96,7 @@
   ],
   "skills": [
     { "group": "Core", "items": "TypeScript, JavaScript, React, Next.js, Node.js, HTML, CSS, Sass" },
-    { "group": "Data and AI", "items": "PostgreSQL, MongoDB, Elasticsearch, Claude Code, MCP, Vertex AI" },
+    { "group": "Data and AI", "items": "SQL, PostgreSQL, MongoDB, Elasticsearch, Claude Code, MCP, Vertex AI" },
     { "group": "Tools", "items": "GitHub Actions, AWS (EC2, S3, Lambda, CloudFormation, DynamoDB), Kubernetes" },
     { "group": "Testing", "items": "Playwright, React Testing Library, Jest, Storybook, Cypress" }
   ],
