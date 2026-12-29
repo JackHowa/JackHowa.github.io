@@ -36,7 +36,7 @@
           "dates": "Oct 2022 – Feb 2024",
           "highlights": [
             "Created and maintained a themeable design system with React and TypeScript",
-            "Migrated React app to Next.js with no regressions, raising Lighthouse score (75 to 99)"
+            "Helped migrate Ember to React and Next.js with no regressions (Lighthouse 75 to 99)"
           ]
         }
       ]
