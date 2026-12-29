@@ -33,10 +33,14 @@ metaCanonicalURL: "https://jackhowa.com/resume/"
 
   <body>
     <main>
-      <a class="home" href="/">Home</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/files/Jack-Howard-Resume.pdf">Download PDF</a>
+      </nav>
       <h1>{{resume.name}}</h1>
       <p class="contact">
         <span>{{resume.location}}</span>
+        <a class="print-only" href="mailto:{{resume.email}}">{{resume.email}}</a>
         {%- for link in resume.links %}
         <a href="{{link.url}}">{{link.label}}</a>
         {%- endfor %}

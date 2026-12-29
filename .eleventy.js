@@ -5,6 +5,7 @@ export default function (eleventyConfig) {
 
   // Copy `images/` to `_site/images`
   eleventyConfig.addPassthroughCopy('images');
+  eleventyConfig.addPassthroughCopy('files');
 
   // copy other needed files
   eleventyConfig.addPassthroughCopy('favicon.ico');

@@ -7,7 +7,8 @@
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve",
-    "build:github": "eleventy --output docs"
+    "build:github": "eleventy --output docs",
+    "build:pdf": "eleventy && sh scripts/resume-pdf.sh"
   },
   "repository": {
     "type": "git",

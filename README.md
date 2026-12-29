@@ -30,7 +30,7 @@ Watches and serves input. Note: Do not edit `_site` files directly.
 
 ## Resume
 
-The resume at [/resume/](https://jackhowa.com/resume/) is built from `_data/resume.json`. Edit that file to update it. Printing the page gives a clean PDF.
+The resume at [/resume/](https://jackhowa.com/resume/) is built from `_data/resume.json`. Edit that file to update it, then run `npm run build:pdf` to refresh the downloadable PDF. That script needs Google Chrome on macOS.
 
 ## Tech
 
